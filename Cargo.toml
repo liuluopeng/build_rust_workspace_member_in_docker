@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "common_type",
+    "my_axum_api",
+    "my_wasm_web",
+    "other_member",
+]
+resolver = "2"

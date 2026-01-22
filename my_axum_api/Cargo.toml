@@ -1,0 +1,14 @@
+[package]
+name = "axum_api"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = "0.8.8"
+tokio = { version = "1.0", features = ["full"] }
+axum_cors = "0.1.7"
+common_type = { path = "../common_type" }
+serde_json = "1.0"
+tower-http = { version = "0.6.8", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3.22"

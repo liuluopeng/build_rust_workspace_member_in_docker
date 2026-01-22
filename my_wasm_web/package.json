@@ -1,0 +1,11 @@
+{
+    "scripts": {
+        "build": "wasm-pack build && vite build",
+        "dev": "wasm-pack build && vite",
+        "preview": "vite preview"
+    },
+    "devDependencies": {
+        "vite": "latest",
+        "vite-plugin-wasm": "^3.5.0"
+    }
+}
